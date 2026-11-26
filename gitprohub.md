@@ -4,4 +4,4 @@ id: gitprohub-submit-test
 name: GitProHub Submit Test
 owner: codersusheel
 repository: https://github.com/codersusheel/gitprohub-submit-test
-description: Testing universal GitProHub repository submission.
+description: Testing automatic GitProHub metadata updates after repository submission.
